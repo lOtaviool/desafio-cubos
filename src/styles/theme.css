@@ -1,0 +1,15 @@
+/* src/styles/theme.css */
+:root {
+  --color-primary: #18111B;
+  --color-secondary: #1E1523;
+  --color-background: #12111380;
+  --color-text: #EEEEF0;
+  --color-component: #8E4EC6;
+
+  --font-family: 'Inter', sans-serif;
+  --font-size-medium: 1rem;
+
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --radius-md: 8px;
+}
